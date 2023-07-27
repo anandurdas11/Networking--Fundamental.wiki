@@ -69,7 +69,9 @@ Welcome to the Networking--Fundamental wiki!
    It shows arp cache with respective IP address and MAC addresses
 
    
-    ![arpa](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/1b7c12c7-19f3-46f5-9db2-c9854768f0e5)
+    
+   ![arpa](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/5b4f766e-e85d-4767-9dc9-ba53d8579fec)
+
 
 
    
