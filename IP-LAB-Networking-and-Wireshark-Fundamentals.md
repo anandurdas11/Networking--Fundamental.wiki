@@ -29,5 +29,22 @@
       
       ![traceroute google com](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/7378a1c1-269a-4c92-b7c1-6fa4648b9f10)
 
+       14 hops left to reach google.com
+
+    b. when first run traceroute on google.com
+
+      no of hops took reach google.com 15 hops
+      
+      
+     ![hop1](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/bd2ed4e7-55ab-4d72-ba02-dd281dee074c)
+   
+     after some time when we run trace route we get decreased hop value 
+    
+      ![Uploading hop2.png…]()
+
+
+     
+      
+
        
   
