@@ -44,9 +44,18 @@
      ![hop2](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/65c41bd4-bb23-4ddf-b2d9-9f0fa1c830ae)
 
 
-
-     
-      
-
-       
+3. Netstat
+   
+   Nestat for routing table 
   
+  ![routing table](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/0a9345e1-bcc1-4a5b-a98e-b4dbb9a026cf)
+
+  Netstat for checking Ethernet statics
+
+  
+ ![ethernet statics](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/4a2a4d7a-5b99-46cc-a5fe-b202d9a29f60) 
+![ipv4statics](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/170cf8a1-ce23-4353-9a45-9a6b5a65d50e)
+![ipv6statics](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/412f4c65-4ab4-4321-bb63-25229f78dee1)
+![tcpv4](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/ae6e79d6-3d6a-4f43-8359-0fede0f3fb76)
+![icmpv4 and other](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/c52f206b-9d49-434f-afd4-60ff03645453)
+
