@@ -77,6 +77,16 @@
 
   
    ![emailexchanger](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/8dee9b94-604e-4500-85f2-08d18307a0ec)
+  
+   Name of the server of the amrita 
+
+   
+   
+  ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/c984f706-218e-4d2c-a24e-d5e64e2a6234)
+
+   I-AM-ELB-01-882940732.ap-south-1.elb.amazonaws.com
+
+   
 
  
   
