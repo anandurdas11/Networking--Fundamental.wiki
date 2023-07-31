@@ -140,8 +140,9 @@
   C. data length and checksum
 
   
-   ![datalengthandchecksum](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/562aab26-e0b2-49a3-b656- 
-   8e674272dbd2)
+   
+   ![datalengthandchecksum](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/1155d43c-7d7c-494f-b8d1-b72442b3c146)
+
 
 
  2.
