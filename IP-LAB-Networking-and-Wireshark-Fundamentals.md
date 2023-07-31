@@ -15,7 +15,11 @@
  C. Pinging localhost
     We ping localhost generally for software testing purpose if pinging localhost fails the firewall blocking ICMP requests
     
-   
+    
+    
+  ![ping localhost](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/c1f6f2fc-97a7-41b7-9a71-abf71546d386)
+
+
 
     
 2. Trace route  commands helpful in finding exact path through which particular request is reaching from source  to destination
