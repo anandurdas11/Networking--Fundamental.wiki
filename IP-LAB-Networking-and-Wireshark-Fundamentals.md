@@ -167,6 +167,36 @@
 
  Secret password LIMBO
 
+ CALL ID 
+ ![callid](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/42c48e68-39d2-4e9f-bb7f-6b8277e81754)
+
+ Bluetooth devices
+
+  
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/ce9a1481-4a10-453e-afad-026250496461)
+
+![bluetoothadapterdetails](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/f7a587fb-2eef-4828-8402-a6382b60d464)
+
+WPA hand shake detail
+ 
+![wpahan](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/c7c7ff58-2aa7-4bb9-8110-ec8ee5b81122)
+
+geolocation
+![geolocation](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/267898ca-a0bc-4909-9c72-cb779fcd15b5)
+
+
+ 
+
+
+
+
+
+
+
+ 
+
+
+
 
 
 
