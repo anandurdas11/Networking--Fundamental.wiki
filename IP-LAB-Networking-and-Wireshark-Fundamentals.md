@@ -86,7 +86,29 @@
 
    I-AM-ELB-01-882940732.ap-south-1.elb.amazonaws.com
 
+  5. ARP and RARP
+    
+    ARP is used in network layer it converts IP to MAC address.
+    RARP converts MAC address to IP address.
+    
+    ![arp entries](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/b8a93e2b-a579-4deb-8835-957e3a64c6cb)
+
+   arp entries for particular interface 
    
+  ![arp entr](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/2a8eb389-d895-4185-ad21-9d57d427deb0)
+
+    Deleting an arp entry  
+
+  ![arpa show](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/4d892cd6-d097-4361-b773-d8103c0f1ae1)
+
+  after deleting 
+
+  ![arpdel](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/66e0ad2f-e914-4019-898d-05f34efd9df6)
+
+  add arp entry
+  
+  
+ ![addarp](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/4bc5130b-a0b7-4d7e-a1fe-86e6eeaceb58)
 
  
   
