@@ -14,6 +14,11 @@
 
  C. Pinging localhost
     We ping localhost generally for software testing purpose if pinging localhost fails the firewall blocking ICMP requests
+
+ 2.
+    Name of the 1.jpg
+    flile type jpg
+   
     
     
     
@@ -134,8 +139,36 @@
 
   C. data length and checksum
 
-     
-   ![datalengthandchecksum](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/eb15d575-8d7f-4531-9bba-24a69364762b)
+  
+   ![datalengthandchecksum](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/562aab26-e0b2-49a3-b656- 
+   8e674272dbd2)
+
+
+ 2.
+   file name transferred is 1.jpg
+
+   
+  ![filetype](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/c24b7d7e-1721-4098-9b85-e3f2073b3ec3)
+
+  hostname
+
+  
+
+ ![hostname](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/4a582305-5ff7-4496-8af3-39e81d4d2a12)
+
+ 3.
+    Extract phone protocals
+
+    
+   ![voicecall](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/93024ecf-26a9-4224-900d-cfbeb7495e4e)
+  
+   
+   ![telephone secret info](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/092f1e26-56d4-4267-a8b0-80b2eefed632)
+
+ Secret password LIMBO
+
+
+
 
 
   
