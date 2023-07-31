@@ -68,4 +68,15 @@
    
    ![nslookup amrita](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/6d0f55ca-7bf6-45b3-b652-0dc3a9f4da3f)
 
+ domain address 192.168.75.47
+  
+
+  The email exchanger for google.com
+
+  is smtp.google.com
+
+  
+   ![emailexchanger](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/8dee9b94-604e-4500-85f2-08d18307a0ec)
+
+ 
   
