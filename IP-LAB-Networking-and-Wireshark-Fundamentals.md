@@ -59,3 +59,13 @@
 ![tcpv4](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/ae6e79d6-3d6a-4f43-8359-0fede0f3fb76)
 ![icmpv4 and other](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/c52f206b-9d49-434f-afd4-60ff03645453)
 
+4. NSLOOKUP
+
+  The nslookup command helps in finding the dns address of the corresponding hostname 
+
+   Nslookup amrita.edu
+  
+   
+   ![nslookup amrita](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/6d0f55ca-7bf6-45b3-b652-0dc3a9f4da3f)
+
+  
