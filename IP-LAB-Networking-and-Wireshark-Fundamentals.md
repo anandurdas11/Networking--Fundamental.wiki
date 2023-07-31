@@ -40,7 +40,9 @@
    
      after some time when we run trace route we get decreased hop value 
     
-      ![Uploading hop2.png…]()
+     
+     ![hop2](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/65c41bd4-bb23-4ddf-b2d9-9f0fa1c830ae)
+
 
 
      
