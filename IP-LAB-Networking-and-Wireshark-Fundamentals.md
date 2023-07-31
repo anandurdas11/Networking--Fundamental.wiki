@@ -110,7 +110,7 @@
   
  ![addarp](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/4bc5130b-a0b7-4d7e-a1fe-86e6eeaceb58)
 
- 6 TCPDUMP
+ 6. TCPDUMP
    
  DNS Traffic capture 
  
@@ -122,5 +122,20 @@
  ![tcpdump1](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/099eff67-3e0f-43c3-ae3e-0b7f2c335620)
 
  
+7. 
+  a. Data transfered
+  
+  ![Datatransfred](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/96cdcdfb-d5d0-41fd-bf80-a480fa810509)
+
+   b. Source and destination
+   
+      
+   ![source and destination](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/6cc15c31-5294-461a-871b-9a6e3ba2fff6)
+
+  C. data length and checksum
+
+     
+   ![datalengthandchecksum](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/eb15d575-8d7f-4531-9bba-24a69364762b)
+
 
   
