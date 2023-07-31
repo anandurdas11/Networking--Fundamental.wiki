@@ -110,5 +110,17 @@
   
  ![addarp](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/4bc5130b-a0b7-4d7e-a1fe-86e6eeaceb58)
 
+ 6 TCPDUMP
+   
+ DNS Traffic capture 
  
+ ![tcpdump2](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/998a72cb-0cbf-4c22-bf52-227e20b10206)
+
+
+ tcpdump on eth0
+
+ ![tcpdump1](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/099eff67-3e0f-43c3-ae3e-0b7f2c335620)
+
+ 
+
   
