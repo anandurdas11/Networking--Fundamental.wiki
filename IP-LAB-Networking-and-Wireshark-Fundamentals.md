@@ -96,7 +96,9 @@
     ARP is used in network layer it converts IP to MAC address.
     RARP converts MAC address to IP address.
     
-    ![arp entries](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/b8a93e2b-a579-4deb-8835-957e3a64c6cb)
+   
+   ![arp entries](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/9c0020f3-5556-4c94-a8bb-ed2eaccba34d)
+
 
    arp entries for particular interface 
    
