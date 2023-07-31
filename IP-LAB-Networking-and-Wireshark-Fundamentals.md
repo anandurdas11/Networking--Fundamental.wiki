@@ -12,3 +12,18 @@
    ![ippacekt8](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/7b7f1b2c-b7bc-4b7f-898e-930db0c14fa7)
 
 
+ C. Pinging localhost
+    We ping localhost generally for software testing purpose if pinging localhost fails the firewall blocking ICMP requests
+    
+   
+
+    
+2. Trace route  commands helpful in finding exact path through which particular request is reaching from source  to destination
+    it helps in showing the no of hops and it helps to resolve the hosts find the round trip time etc.
+
+   a. Trace route google.com
+      
+      ![traceroute google com](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/7378a1c1-269a-4c92-b7c1-6fa4648b9f10)
+
+       
+  
