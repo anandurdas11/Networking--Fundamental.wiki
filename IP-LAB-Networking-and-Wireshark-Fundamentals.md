@@ -190,12 +190,12 @@ geolocation
 Map
 ![map](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/518f5795-6ee8-4c70-bf8a-152a319cadaf)
 
-Wireless protocal analyses
-
-![wirelesssenabled](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/240bf632-804d-4ba2-8c6a-024cdfd709a5)
+Protacal level info
 
 
  
+![ipprotcalslevelinfo](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/b1b893b5-4234-41e2-9e7a-1c0f72852234)
+
 
 
 
