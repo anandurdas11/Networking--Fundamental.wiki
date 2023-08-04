@@ -34,4 +34,8 @@ Content length returned
 #7 By inspecting the raw data in the packet content window, do you see any headers within the data that are not displayed in the packet-listing window? If so, name one.
 There is no header
 
-#8 
+#8 Inspect the contents of the first HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE” line in the HTTP GET
+   NO 
+   ![modifies](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/2298dc4e-793d-468e-abf4-592bb8ae2a37)
+
+   
