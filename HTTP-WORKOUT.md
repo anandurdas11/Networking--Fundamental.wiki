@@ -1,4 +1,4 @@
-Capturing the h
+Capturing the traffic 
 
 Version of HTTP
  HTTP 1.1
@@ -22,5 +22,13 @@ Ip address of gaia.cs.umass.edu
 Status code 
 ![status code](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/35581534-122e-4e17-8c98-720c57e2ff6b)
 
+When was the HTML file that you are retrieving last modified at the server?
+
+HTML file was not modified 
+![datemodified](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/aaafcaec-8dab-44f7-8780-394d60db29f4)
+
+Content length returned 
+
+![content length](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/e9bd06cd-21b4-4703-8422-56e95e671ddc)
 
 
