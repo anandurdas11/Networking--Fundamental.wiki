@@ -20,11 +20,13 @@ Capturing the traffic
 ![ipofmycomputer](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/7db2ecba-f27c-486c-b322-ae5e20bcd73e)
 
 #5 Status code 
+
 ![status code](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/35581534-122e-4e17-8c98-720c57e2ff6b)
 
 #6 When was the HTML file that you are retrieving last modified at the server?
 
 HTML file was not modified 
+
 ![datemodified](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/aaafcaec-8dab-44f7-8780-394d60db29f4)
 
 Content length returned 
@@ -38,4 +40,9 @@ There is no header
    NO 
    ![modifies](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/2298dc4e-793d-468e-abf4-592bb8ae2a37)
 
+#9 Inspect the contents of the server response. Did the server explicitly return the contents of the file? How can you tell?
+   Yes server explicitly returned the content 
    
+   ![return data](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/2d7c40c9-33d1-472e-9a98-f3f51d9be3b7)
+
+     
