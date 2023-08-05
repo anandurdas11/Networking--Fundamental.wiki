@@ -59,14 +59,22 @@ Yes it is explicitly returning the content of the page
 #12 How many HTTP GET request messages did your browser send? Which packet number in the trace contains the GET message for the Bill or Rights
 
   Total no of requests 4 
-  The GET Message is in first packet 
+  The GET Message is in 177 packet 
 
   
   ![getmessage](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/f861d23d-02c0-4075-b61b-b9cccc637f0a)
 
 #13 Which packet number in the trace contains the status code and phrase associated with the response to the HTTP GET request
    
-    2 packet        
+    197 packet contains the status code         
    
   ![responsetohttpget](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/fa08151e-3db5-463c-9101-dbfa37a35e1c)
+#14 What is the status code and phrase in the response
+  
+  ![statuscodereturne](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/9b69405c-83a8-44ba-aa58-54bfeb38ea6f)
 
+#15 How many data-containing TCP segments were needed to carry the single HTTP response and the text of the Bill of Rights
+  
+  ![tcpsegement](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/dc57ab02-7cb7-4e66-a697-3c4cf2d99a89)
+
+  
