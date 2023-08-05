@@ -55,4 +55,18 @@ The status code is 200 Ok
 
 ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/1ebb55a2-a7d7-4e0a-9882-e29e97657e60)
 Yes it is explicitly returning the content of the page 
-     
+
+#12 How many HTTP GET request messages did your browser send? Which packet number in the trace contains the GET message for the Bill or Rights
+
+  Total no of requests 4 
+  The GET Message is in first packet 
+
+  
+  ![getmessage](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/f861d23d-02c0-4075-b61b-b9cccc637f0a)
+
+#13 Which packet number in the trace contains the status code and phrase associated with the response to the HTTP GET request
+   
+    2 packet        
+   
+  ![responsetohttpget](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/fa08151e-3db5-463c-9101-dbfa37a35e1c)
+
