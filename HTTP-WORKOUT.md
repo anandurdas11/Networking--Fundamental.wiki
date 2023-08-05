@@ -45,4 +45,14 @@ There is no header
    
    ![return data](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/2d7c40c9-33d1-472e-9a98-f3f51d9be3b7)
 
+#10 Now inspect the contents of the second HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE:” line in the HTTP GET? What information follows the “IF-MODIFIED-SINCE:” header
+
+  
+ ![if modified ](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/df586c2f-4dfa-4cf7-ac3f-e24efd77d993)
+#11 What is the HTTP status code and phrase returned from the server in response to this second HTTP GET? Did the server explicitly return the file’s contents? Explain.
+
+The status code is 200 Ok 
+
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/1ebb55a2-a7d7-4e0a-9882-e29e97657e60)
+Yes it is explicitly returning the content of the page 
      
