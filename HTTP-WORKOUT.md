@@ -75,6 +75,5 @@ Yes it is explicitly returning the content of the page
 
 #15 How many data-containing TCP segments were needed to carry the single HTTP response and the text of the Bill of Rights
   
-  ![tcpsegement](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/dc57ab02-7cb7-4e66-a697-3c4cf2d99a89)
+![tcpsegement](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/3e7b73ae-672a-4f95-9213-81a753d7a710)
 
-  
