@@ -77,3 +77,20 @@ Yes it is explicitly returning the content of the page
   
 ![tcpsegement](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/3e7b73ae-672a-4f95-9213-81a753d7a710)
 
+#16 What is the server’s response (status code and phrase) in response to the initial HTTP GET message from your browser
+   
+  
+   ![statusunauthorize](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/603e7d80-c2ed-41f4-bcd4-ff3d8c7d3955)
+
+    
+#17 When your browser sends the HTTP GET message for the second time, what new field is included in the HTTP GET message
+    
+    Additional feild added id authorization feild 
+    
+   
+   ![auther](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/78387027-8eea-4e4f-9d11-82e779b40f6d)
+
+   
+
+    
+   
