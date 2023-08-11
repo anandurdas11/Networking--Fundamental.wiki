@@ -42,12 +42,22 @@ e) What is the sequence number of the TCP segment containing the HTTP POST comma
 f) Plot the RTT Graph
   
    ![rtt graph](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/3fdf00ab-ffc2-44ee-9271-981046c62d39)
+
+
 g) First six packet with post along with length 
 
    ![firstsix](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/35c93426-cecd-46bd-86b4-7f302685a7f3)
 
 
+h) Are there any retransmitted segments in the trace file? What did you check for (in the trace) in order to answer this question
+   For checking the retransmission status we check the iRTT Feild since they there is no change in the iRTT feild of any packet so we can say that 
+   there no packet retransmission.
+   ![retransmission chek](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/cbe9e78f-db50-4a03-9272-295c055fc05f)
+
+i) What is the throughput (bytes transferred per unit time) for the TCP connection? Explain how you calculated this value.
+
    
+  ![throughputgrap](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/df721200-2758-4e2d-9b2f-3c38515ccc02)
 
-
+   we can calculate throughput by using the following equation = totalbytestransferred/time
    
