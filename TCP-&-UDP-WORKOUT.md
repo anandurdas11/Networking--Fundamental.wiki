@@ -60,4 +60,44 @@ i) What is the throughput (bytes transferred per unit time) for the TCP connecti
   ![throughputgrap](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/df721200-2758-4e2d-9b2f-3c38515ccc02)
 
    we can calculate throughput by using the following equation = totalbytestransferred/time
+
+
+**UDP**
+
+j) Select one UDP packet from your trace. From this packet, determine how many fields the are in the UDP header. Name these fields.
    
+   ![Udpdiagram](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/37e81923-2485-43e8-bf5b-7379262d41e3)
+k) By consulting the displayed information in Wireshark’s packet content field for this packet, determine the length (in bytes) of each of the UDP header 
+   fields.
+   ![udplength](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/eb769007-e471-4889-aba4-63b48503a01b)
+
+l) The value in the Length field is the length of what? Verify your claim with your captured UDP packet.
+   
+  It's the length of the header and data 
+  
+  ![lengthfiled](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/55ae17db-58d8-4e3b-8c82-724477bc7a52)
+
+m) What is the protocol number for UDP? Give your answer in both hexadecimal and decimal notation.
+  
+   Protocol no for udp is 11 in Hexa and 17 in decimal
+   
+   ![udpproctocalno](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/4144a952-7c13-4516-a926-dc081457f39c)
+
+n) Examine a pair of UDP packets in which your host sends the first UDP packet and the second UDP packet is a reply to this first UDP packet. Describeb t 
+   the relationship between the port numbers in the two packets.
+  
+   GET Request
+
+   ![get](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/457d9914-f0df-497a-8c42-bd8d99419ac7)
+
+   Response msg
+
+
+   ![reponse](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/8a625142-6aa4-4979-9df0-2577083a502b)
+
+
+   The relationship between source port and destination port is essential for two-way communication. When a UDP datagram is sent from a source to a 
+   destination, the source port of the sender helps the recipient to know which application sent the datagram, and the destination port guides the 
+   recipient on which application should process the incoming datagram.
+
+
