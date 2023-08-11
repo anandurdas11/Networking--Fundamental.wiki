@@ -42,10 +42,10 @@ e) What is the sequence number of the TCP segment containing the HTTP POST comma
 f) Plot the RTT Graph
   
    ![rtt graph](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/3fdf00ab-ffc2-44ee-9271-981046c62d39)
-g) Length of each graph 
+g) First six packet with post along with length 
 
-   
-   ![rtt graph](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/c7f2c0f4-1735-4850-b1e2-2cb59e90e800)
+   ![firstsix](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/35c93426-cecd-46bd-86b4-7f302685a7f3)
+
 
    
 
