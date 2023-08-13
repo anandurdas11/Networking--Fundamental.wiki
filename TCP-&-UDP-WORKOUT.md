@@ -39,14 +39,20 @@ e) What is the sequence number of the TCP segment containing the HTTP POST comma
   ![postintcp](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/2036362a-9c1f-498b-b715-095f77159b2f)
   
    SQUENCE NUMBER 1
+
 f) Plot the RTT Graph
   
-   ![rtt graph](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/3fdf00ab-ffc2-44ee-9271-981046c62d39)
+   
+   ![RTTg](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/45ce3b59-45ab-47be-80b3-8b24a0c320b6)
+
 
 
 g) First six packet with post along with length 
 
    ![firstsix](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/35c93426-cecd-46bd-86b4-7f302685a7f3)
+
+   
+   ![Squencesnumbersixpack](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/e5569b05-392d-46fe-b8ea-84d473d52e0e)
 
 
 h) Are there any retransmitted segments in the trace file? What did you check for (in the trace) in order to answer this question
@@ -57,7 +63,7 @@ h) Are there any retransmitted segments in the trace file? What did you check fo
 i) What is the throughput (bytes transferred per unit time) for the TCP connection? Explain how you calculated this value.
 
    
-  ![throughputgrap](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/df721200-2758-4e2d-9b2f-3c38515ccc02)
+   ![throughputgrap](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/d63535e6-3a0a-4581-b3a9-8424d4957dab)
 
    we can calculate throughput by using the following equation = totalbytestransferred/time
 
