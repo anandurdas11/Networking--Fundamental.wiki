@@ -12,3 +12,12 @@
      
    ![renew1](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/2aeb97fd-0a4b-4431-a048-5bf46681b48b)
 
+d) Wait until the “ipconfig /renew” has terminated. Then enter the same command “ipconfig /renew” again.
+   
+   ![renew1](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/2aeb97fd-0a4b-4431-a048-5bf46681b48b)
+
+e) When the second “ipconfig /renew” terminates, enter the command “ipconfig/release” to release the previously-allocated IP address to your computer.
+   
+   ![renew1](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/ce8f5a4b-d242-414f-833f-5a9b52e555d5)
+
+   
