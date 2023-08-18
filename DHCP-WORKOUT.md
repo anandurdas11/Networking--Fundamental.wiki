@@ -41,10 +41,34 @@ g) Stop Wireshark packet capture.
   
   c) What is the link-layer (e.g., Ethernet) address of your host?
   
-       
-    ![hostaddr](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/2142053b-b8b2-4603-a58a-5725bba7e6fd)
+    
+     ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/2e4ea1b8-4d10-4c1f-b914-f5ef577b9f8c)
 
    
   d) What values in the DHCP discover message differentiate this message from the DHCP request message?
+
+    DHCP request message
+   
+   ![Dhcprequest](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/e7953fd0-4943-4585-9fac-5c165e5ed96b)
+
+   DHCP Discover message
+   
+   
+   ![dhcpdiscover](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/c15a1baf-cd97-432e-8ed4-8100d1e67d2c)
+
+e) What is the value of the Transaction-ID in each of the first four (Discover/Offer/Request/ACK) DHCP messages? What are the values of the Transaction- 
+   ID in the second set (Request/ACK) set of DHCP messages? What is the purpose of the Transaction-ID field?
+   
+   First 4 packets
+    
+   ![trancscationfirst4](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/2fe5e9b8-6330-4577-a37e-dc6111519bf6)
+
+   Second set of packets
+
+   ![secondsetranscationid](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/3a4b1060-51d7-41b4-b41f-a362f67ce039)
+
+   Transaction IDs are unique identifiers for each transaction, such as an order confirmation number. They help avoid counting duplicate conversions. Use 
+   transaction IDs for tracking online and offline conversions.
+   
 
       
