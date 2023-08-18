@@ -28,4 +28,8 @@ g) Stop Wireshark packet capture.
 
    ![wiresharkstop](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/ce9bc88b-c000-4ab1-a13f-c77dc13fe932)
 
+2. Open the captured traffic file and given pcap file “dhcp” in Wireshark to answer the following questions.
     
+   a) Are DHCP messages sent over UDP or TCP?  
+
+      
