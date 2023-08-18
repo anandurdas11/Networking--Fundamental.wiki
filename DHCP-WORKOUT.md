@@ -87,8 +87,35 @@ g) What is the IP address of your DHCP server?
 h) What IP address is the DHCP server offering to your host in the DHCP Offer message? Indicate which DHCP message contains the offered DHCP address.
 
    ![ipgivenbydhcp](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/69d361e6-dedc-425a-8cb7-f38c5141d275)
+   
+   DHCP message contains the  offered dhcp address
+
+i) In the example screenshot in this assignment, there is no relay agent between the host and the DHCP server. What values in the trace indicate the 
+   absence of a relay agent? Is there a relay agent in your experiment? If so what is the IP address of the agent?
+There is no relay agent in the packet file if take the any packet in the pcap file we get the relay agent ip as 0.0.0.0 the purpose of relay  is for the communication outside the network. Since the traffic captured in the same network so there no relay agent in this capture.
+The ip of the relay agent : 0.0.0.0
+
+j) Explain the purpose of the router and subnet mask lines in the DHCP offer message.
+
+   Subnet the mask tells the client which subnet mask to use.
+   The router line indicates where the client should send messages by default.
+  
+k) In the DHCP trace file, the DHCP server offers a specific IP address to the client. In the client’s response to the first server OFFER message, does 
+   the client accept this IP address? Where in the client’s RESPONSE is the client’s requested address?
+
+   The client accepts the IP address given in the oﬀer message within the request message. After being oﬀered the IP address 192.168.1.101 in the oﬀer 
+   message, my client sent back a message further requesting that speciﬁc IP address.
+
+l) Explain the purpose of the lease time. How long is the lease time in your experiment?
+
+  The purpose of lease time is to tell the client how long they can use the speciﬁc IP address assigned by the server before they will have to be 
+  assigned a new one.
 
   
-  
+m) What is the purpose of the DHCP release message? Does the DHCP server issue an acknowledgment of receipt of the client’s DHCP request? What would 
+   happen if the client’s DHCP release message is lost?
 
-      
+   The purpose of the release message is to release the IP address back to the server.There is no veriﬁcation that the release message has been 
+   received by the server.If the message is lost, the client releases the IP address, but the server will not reassign that address until the clients 
+   lease on the address expires.
+        
