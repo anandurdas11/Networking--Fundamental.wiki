@@ -32,4 +32,17 @@ g) Stop Wireshark packet capture.
     
    a) Are DHCP messages sent over UDP or TCP?  
 
+      ![dhcpusingudp](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/5ba795b0-0353-4e9a-b198-58ce235e9e06)
+
+   b) Draw a timing datagram illustrating the sequence of the first four-packet Discover/Offer/Request/ACK DHCP exchange between the client and server. 
+      For each packet, indicated the source and destination port numbers.
+      
+      ![dhcptimingdiagram](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/7d6271a2-4917-4bb9-bd42-8044275796b2)
+  
+  c) What is the link-layer (e.g., Ethernet) address of your host?
+
+     ![hostaddr](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/d85d95df-cdab-4399-bc76-1a96c0725c2a)
+
+     
+
       
