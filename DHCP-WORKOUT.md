@@ -111,11 +111,24 @@ l) Explain the purpose of the lease time. How long is the lease time in your exp
   The purpose of lease time is to tell the client how long they can use the speciﬁc IP address assigned by the server before they will have to be 
   assigned a new one.
 
+  ![lease time ](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/e7970e92-aa5f-4852-9dda-57b105984336)
+
   
 m) What is the purpose of the DHCP release message? Does the DHCP server issue an acknowledgment of receipt of the client’s DHCP request? What would 
    happen if the client’s DHCP release message is lost?
 
    The purpose of the release message is to release the IP address back to the server.There is no veriﬁcation that the release message has been 
-   received by the server.If the message is lost, the client releases the IP address, but the server will not reassign that address until the clients 
+   received by the server. If the message is lost, the client releases the IP address, but the server will not reassign that address until the clients 
    lease on the address expires.
-        
+
+n) Clear the DHCP filter from your Wireshark window. Were any ARP packets sent or received during the DHCP packet-exchange period? If so, explain the 
+   purpose of those ARP packets.
+  
+  ![arpanddhcp](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/db93c40b-7f5d-4af5-8e69-7821633a132c)
+
+  Arp packet is send as a broad cast message during the dhcp address assigning the address
+
+  Arp help in identifying MAC address when an IP address is known, by broadcasting an ARP request message to all devices on a particular Ethernet network
+  To use the gathered information to create a viewable table of IP address to MAC address mappings
+
+  
