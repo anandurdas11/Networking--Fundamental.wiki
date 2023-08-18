@@ -39,11 +39,12 @@ g) Stop Wireshark packet capture.
       
       ![dhcptimingdiagram](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/7d6271a2-4917-4bb9-bd42-8044275796b2)
   
-  c) What is the link-layer (e.g., Ethernet) address of your host?
-  
-    
-     ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/2e4ea1b8-4d10-4c1f-b914-f5ef577b9f8c)
+ 
+    c) What is the link-layer (e.g., Ethernet) address of your host?
 
+       
+      ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/cc4a7ae0-6cc6-4390-8d8d-4f656c7879a8)
+      
    
   d) What values in the DHCP discover message differentiate this message from the DHCP request message?
 
