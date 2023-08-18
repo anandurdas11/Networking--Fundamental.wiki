@@ -70,6 +70,25 @@ e) What is the value of the Transaction-ID in each of the first four (Discover/O
 
    Transaction IDs are unique identifiers for each transaction, such as an order confirmation number. They help avoid counting duplicate conversions. Use 
    transaction IDs for tracking online and offline conversions.
+  
+f) A host uses DHCP to obtain an IP address, among other things. But a host’s IP address is not confirmed until the end of the four-message exchange! If 
+   the IP address is not set until the end of the four-message exchange, then what values are used in the IP datagrams in the four-message exchange? For 
+   each of the four DHCP messages (Discover/Offer/Request/ACK DHCP), indicate the source and destination IP addresses that are carried in the 
+   encapsulating IP datagram.
+
    
+   
+   ![sourceandadr](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/0bf2139c-ae31-45b3-9330-96b6ca1715ce)
+
+g) What is the IP address of your DHCP server?
+
+   Ip address 192.168.1.2
+
+h) What IP address is the DHCP server offering to your host in the DHCP Offer message? Indicate which DHCP message contains the offered DHCP address.
+
+   ![ipgivenbydhcp](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/69d361e6-dedc-425a-8cb7-f38c5141d275)
+
+  
+  
 
       
