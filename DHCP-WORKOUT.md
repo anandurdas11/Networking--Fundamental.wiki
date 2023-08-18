@@ -7,6 +7,10 @@
 
  b) Start up the Wireshark packet sniffer.
 
+   
+   ![wireshark](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/e845b9a6-56d0-4a2e-87dc-ef2e1c5302c3)
+
+
  c) Now go back to the Windows Command Prompt and enter “ipconfig /renew”.
     
      
@@ -20,4 +24,8 @@ e) When the second “ipconfig /renew” terminates, enter the command “ipconf
    
    ![renew1](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/ce8f5a4b-d242-414f-833f-5a9b52e555d5)
 
-   
+g) Stop Wireshark packet capture.
+
+   ![wiresharkstop](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/ce9bc88b-c000-4ab1-a13f-c77dc13fe932)
+
+    
