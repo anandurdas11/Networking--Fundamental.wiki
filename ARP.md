@@ -62,4 +62,11 @@
   d. What is the value of the opcode field within the ARP-payload part of the Ethernet frame in which an ARP request is made?
 
    ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/0397cbdc-d63c-45a0-be6b-bab88602b604)
+ 
+  
+ e. Does the ARP message contain the IP address of the sender?
+
+  
+   
+  ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/6084d205-3fb8-4193-95e3-e21a80f0daf7)
 
