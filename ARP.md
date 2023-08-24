@@ -37,6 +37,13 @@
    
       it is the address of computer 
 
+   c. Give the hexadecimal value for the two-byte Frame type field. What upper layer protocol does this correspond to?
+
+
+    
+     ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/9ba102f2-317a-44fd-853e-2b4ec88879f2)
+
+
 
 
 
