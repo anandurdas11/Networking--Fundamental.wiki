@@ -98,4 +98,8 @@ d. What are the hexadecimal values for the source and destination addresses in t
   
   ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/04267bf9-825c-421c-be0d-1156f4e15b2a)
 
-   
+e. There is yet another computer on this network, as indicated by packet 6 – another ARP request. Why is there no ARP reply (sent in response to the ARP 
+    request in packet 6) in the packet trace? 
+
+   There is no arp reply for the request because the specified device with that ip may be down in the network or we can say that device specified may 
+   have changed the ip address.The ARP request is broadcast, but arp reply is an unicast packet, only the targeted machine will receive it.
