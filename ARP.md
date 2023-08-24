@@ -59,5 +59,7 @@
 
    ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/0397cbdc-d63c-45a0-be6b-bab88602b604)
 
+  d. What is the value of the opcode field within the ARP-payload part of the Ethernet frame in which an ARP request is made?
 
+   ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/0397cbdc-d63c-45a0-be6b-bab88602b604)
 
