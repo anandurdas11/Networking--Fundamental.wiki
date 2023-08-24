@@ -50,7 +50,9 @@
       
      ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/41db0a18-e010-4516-ab69-47ab0296476c)
 
+   b. b. Give the hexadecimal value for the two-byte Ethernet Frame type field.
 
-
+     
+     ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/328eb144-f174-4477-90a2-fe6392ae8a38)
 
 
