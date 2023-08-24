@@ -70,3 +70,7 @@
    
   ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/6084d205-3fb8-4193-95e3-e21a80f0daf7)
 
+ f. Where in the ARP request does the “question” appear – the Ethernet address of the machine whose corresponding IP address is being queried?
+
+   
+   ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/8e416046-baa0-4806-a4b9-b319fe29e3ad)
