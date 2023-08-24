@@ -5,3 +5,7 @@ Creating the network with 4 routers and 4 switches
 Configuring  Router 1 for communication 
 
 ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/206fa6e9-4ac6-492c-a997-4ae3b7fdc153)
+
+Configuring  Router 2 for communication
+
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/fa8716b9-fb01-4e20-9fba-eaf40a77064c)
