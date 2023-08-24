@@ -56,8 +56,8 @@
      ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/328eb144-f174-4477-90a2-fe6392ae8a38)
 
   c. How many bytes from the very beginning of the Ethernet frame does the ARP opcode field begin?
-   
-     
-     ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/d2840a32-4fa1-4aa0-9440-fd6eafd212e0)
+
+   ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/0397cbdc-d63c-45a0-be6b-bab88602b604)
+
 
 
