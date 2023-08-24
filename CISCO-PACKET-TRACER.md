@@ -17,3 +17,8 @@ Configuring Router 3 for communication
 Configuring Router 4 for communication 
 
 ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/aea8e0d7-7470-4e26-be24-87f5ca2ba1a3)
+
+Simulation table 
+
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/0eac22d6-8f29-4472-b9ff-d77feb2b9370)
+
