@@ -24,5 +24,19 @@
    a. What is the value of the Ethernet source address?
 
       
-      ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/29d7de96-ecf5-4cc2-9c86-c5c8b2635dcf)
+      
+      ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/8f649283-3945-474b-8068-086b7e89150d)
+
+
+   b. What is the destination address in the Ethernet frame? Is this the Ethernet address of your computer?
+
+      
+     
+      ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/9148a717-6218-46db-a51f-b90015243707)
+
+   
+      it is the address of computer 
+
+
+
 
