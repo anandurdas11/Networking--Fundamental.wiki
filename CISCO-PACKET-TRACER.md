@@ -9,3 +9,9 @@ Configuring  Router 1 for communication
 Configuring  Router 2 for communication
 
 ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/fa8716b9-fb01-4e20-9fba-eaf40a77064c)
+
+Configuring Router 3 for communication
+
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/ec6dca25-58a9-41b0-92e2-11d7f7999970)
+
+Configuring Router 4 for communication 
