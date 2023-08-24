@@ -92,3 +92,10 @@ c. Where in the ARP message does the “answer” to the earlier ARP request app
 
    
   ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/bf1c9738-a87a-458a-9e3e-71b69260cc6f)
+
+d. What are the hexadecimal values for the source and destination addresses in the Ethernet frame containing the ARP reply message?
+
+  
+  ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/04267bf9-825c-421c-be0d-1156f4e15b2a)
+
+   
