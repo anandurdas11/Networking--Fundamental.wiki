@@ -74,3 +74,12 @@
 
    
    ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/8e416046-baa0-4806-a4b9-b319fe29e3ad)
+
+
+4. Answer the following questions based on the contents of the ARP Reply packets.
+
+   a. How many bytes from the very beginning of the Ethernet frame does the ARP opcode field begin?
+
+      
+     ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/cf27a40c-a9cc-421a-841d-b1f8a2df69ef)
+
