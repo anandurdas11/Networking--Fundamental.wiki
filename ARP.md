@@ -17,3 +17,12 @@
 
       
       ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/cfca1868-15b2-4124-bdd0-e25d3fee6bd4)
+     
+       it corresponds to ipv4
+
+2. Answer the following questions based on the contents of the Ethernet frame containing the first byte of the HTTP response message.
+   a. What is the value of the Ethernet source address?
+
+      
+      ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/29d7de96-ecf5-4cc2-9c86-c5c8b2635dcf)
+
