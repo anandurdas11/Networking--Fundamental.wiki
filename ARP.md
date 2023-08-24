@@ -87,5 +87,8 @@
 
    ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/059a269b-ede3-4ae1-9302-f32555863873)
 
+c. Where in the ARP message does the “answer” to the earlier ARP request appear – the IP address of the machine having the Ethernet address whose 
+   corresponding IP address is being queried?
 
-
+   
+  ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/bf1c9738-a87a-458a-9e3e-71b69260cc6f)
