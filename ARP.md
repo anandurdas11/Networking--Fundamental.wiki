@@ -44,6 +44,13 @@
      ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/9ba102f2-317a-44fd-853e-2b4ec88879f2)
 
 
+3. Answer the following questions based on the contents of the ARP Request packets.
+   a. What are the hexadecimal values for the source and destination addresses in the Ethernet frame containing the ARP request message?
+
+      
+     ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/41db0a18-e010-4516-ab69-47ab0296476c)
+
+
 
 
 
