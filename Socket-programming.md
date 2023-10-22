@@ -105,3 +105,8 @@ rsa_client.py
     client_socket.close()
 
 
+
+## output:
+
+
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/1705b3f8-43a5-49a7-9dee-8eb5c3f0da53)
