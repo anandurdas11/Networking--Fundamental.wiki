@@ -1,4 +1,4 @@
-Simple socket program for the communication between single client and single sever without in any encryption
+Simple socket program for the communication between single client and single sever without in any encryption(one way)
 
 server.py
  
@@ -8,7 +8,15 @@ client.py
 
 ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/d05257f8-7310-420b-a2ca-93ee6e801a39)
 
-Simple socket program for the communication between single client and single sever with rsa encryption
+output :
+
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/5499e6a7-1a62-4c3e-bec7-14eb41b412fe)
+
+wireshark capture output
+
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/e0ebb73c-ee75-4d18-a659-d15e0c9a0c3d)
+
+Simple socket program for the communication between single client and single sever with rsa encryption (one way)
 
 rsa_sever.py
 
@@ -110,3 +118,49 @@ rsa_client.py
 
 
 ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/1705b3f8-43a5-49a7-9dee-8eb5c3f0da53)
+
+wireshark output 
+
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/2fb85640-6e63-47d9-8451-ca51273190a3)
+
+Here we can see that the data is encrypted when sent from client to server 
+
+simple socket program to implement to way communication between the client and sever without encryption 
+
+server.py
+
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/32cdcd75-bef3-4ace-9fe2-d7f294eb4aef)
+
+client.py
+
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/cf240afb-e5f0-4da6-9eae-b31f08f4f199)
+
+output :
+
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/5c8ee8ea-e850-4178-a830-c761fde96790)
+
+
+Wire shark packet capture 
+
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/2553277b-ee26-4cc5-a18b-4a5d23e59ac3)
+
+Since the communication is not encrypted we can see that the content of the message
+
+simple socket program to implement to way communication between the client and sever with encryption 
+
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/68959a55-a006-403f-809f-2db3b462363f)
+
+
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/2cfb2a1c-c4fe-4bbc-b45b-e9b535ca5494)
+
+
+output:
+
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/353cbc9d-46e2-488d-af0e-22efe1fdbec9)
+
+wire shark output:
+
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/ba4f6de4-92c5-435c-9ecc-8a6954e7e0da)
+
+
+
