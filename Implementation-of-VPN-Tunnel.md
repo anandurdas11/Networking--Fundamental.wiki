@@ -16,9 +16,27 @@ We can get after configuring the Host and server
 
 ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/a4f9e45d-8c2f-4d54-9c19-c03d32fc965e)
 
-Task 2: Create and Configure TUN Interface
+Task 2a: Create and Configure TUN Interface
 
 ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/edbec13e-0f34-416e-a5c6-f8beb310892b)
+
+Task 2.b: Set up the TUN Interface
+
+Tun.py
+
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/d780c5b2-2b9d-4ac8-9a11-9c6fb645524f)
+
+
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/2f9b4089-51dd-4991-8778-9447f2870da8)
+
+Task 2.c: Read from the TUN Interface
+
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/e516391c-29d0-4352-a1fc-48a446d122c5)
+
+
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/637b33c6-8dca-441a-b433-09d26f1204d3)
+
+
 
 
 
