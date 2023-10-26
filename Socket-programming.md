@@ -1,3 +1,5 @@
+Task 1
+
 Simple socket program for the communication between single client and single sever without in any encryption(one way)
 
 server.py
@@ -15,6 +17,8 @@ output :
 wireshark capture output
 
 ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/e0ebb73c-ee75-4d18-a659-d15e0c9a0c3d)
+
+Task 2
 
 Simple socket program for the communication between single client and single sever with rsa encryption (one way)
 
@@ -125,6 +129,8 @@ wireshark output
 
 Here we can see that the data is encrypted when sent from client to server 
 
+Task 3 
+
 simple socket program to implement to way communication between the client and sever without encryption 
 
 server.py
@@ -146,6 +152,10 @@ Wire shark packet capture
 
 Since the communication is not encrypted we can see that the content of the message
 
+
+Task 4
+
+
 simple socket program to implement to way communication between the client and sever with encryption 
 
 ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/68959a55-a006-403f-809f-2db3b462363f)
@@ -163,4 +173,30 @@ wire shark output:
 ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/ba4f6de4-92c5-435c-9ecc-8a6954e7e0da)
 
 
+Task 5
+
+
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/45e5edc3-5f89-42cb-bbb8-cede2c109e79)
+
+To implement the above concept using socket programming and creating a chat room for client1 and client2 where server is the key distributer
+
+
+Server.py
+
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/aca1cc52-034d-4325-a847-c431685854a5)
+
+Client.py
+
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/1c64fe73-e748-4b8f-a6b7-6d2515d23495)
+
+
+output:
+
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/43717a21-a271-4e1c-9ceb-3d1e4dea8392)
+
+wire shark output:
+
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/adf5f22c-616f-49ab-aa17-a5dcd20146f0)
+
+the communication is encrypted so by sniffing the packet we will not able to get the message.
 
