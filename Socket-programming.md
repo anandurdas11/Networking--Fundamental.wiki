@@ -131,7 +131,7 @@ Here we can see that the data is encrypted when sent from client to server
 
 Task 3 
 
-simple socket program to implement to way communication between the client and sever without encryption 
+simple socket program to implement to way communication between the client and sever without encryption (2 way ) 
 
 server.py
 
@@ -156,7 +156,7 @@ Since the communication is not encrypted we can see that the content of the mess
 Task 4
 
 
-simple socket program to implement to way communication between the client and sever with encryption 
+simple socket program to implement to way communication between the client and sever with encryption (2 way)
 
 ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/68959a55-a006-403f-809f-2db3b462363f)
 
