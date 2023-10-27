@@ -36,6 +36,16 @@ Task 2.c: Read from the TUN Interface
 
 ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/637b33c6-8dca-441a-b433-09d26f1204d3)
 
+Task 2.d: Write to the TUN Interface
+Please modify the tun.py code according to the following requirements:
+
+After getting a packet from the TUN interface, if this packet is an ICMP echo request packet, construct a corresponding echo reply packet and write it to the TUN interface. Please provide evidence to show that the code works as expected.
+
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/8a8648bf-3263-4d07-91bf-f1446a665c67)
+
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/33bb27f0-770d-46f1-a3d5-38b34d8459a4)
+
+
 
 
 
