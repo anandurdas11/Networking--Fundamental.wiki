@@ -45,6 +45,36 @@ After getting a packet from the TUN interface, if this packet is an ICMP echo re
 
 ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/33bb27f0-770d-46f1-a3d5-38b34d8459a4)
 
+Here the icmp packet to destination so we are getting the replies
+
+When packet with an arbitary value it show error while the execution 
+
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/bfed4759-a093-4f18-b5e8-e73a395f9606)
+
+packet will be send to destination so there packet loss
+
+Task 3: Send the IP Packet to VPN Server Through a Tunnel
+
+  Tun _server.py
+
+  
+  ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/977cb2a3-11fe-49fb-a40b-8414cd2a8abc)
+
+  
+  Tun_client.py
+
+  
+  ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/9bdaa56e-a17e-4001-b25c-f8b5213b5daf)
+
+
+ 
+ ![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/64e90ec3-bdc5-48ec-b6b2-77d979c2740c)
+
+ We can see that packet flow through tun0 interface and reach the server 
+
+Task 4: Set Up the VPN Server
+
+
 
 
 
