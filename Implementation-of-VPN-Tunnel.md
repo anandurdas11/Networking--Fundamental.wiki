@@ -74,6 +74,11 @@ Task 3: Send the IP Packet to VPN Server Through a Tunnel
 
 Task 4: Set Up the VPN Server
 
+Enabling the port forwarding 
+
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/950d3961-f6aa-4a03-af73-a3e31bbb07b0)
+
+
 
 
 
