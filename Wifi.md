@@ -1,22 +1,17 @@
-a. Open Wi-Fi (No Password) - Personal
-a. Analyse the Wi-Fi header parameters for each of the traffic files captured.
+## Open Wi-Fi (No Password) - Personal
 
-b. Capture the 4-way handshake of wpa2 and analyze the various keys transmitted during the process.
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/673d0787-cf1f-4a7f-8af5-99baa94c8a84)
 
-c. After capturing the traffic as an outsider, with the available information, try to identify the Wi-Fi header details.
+we can see some search performed by the other user 
 
-d. Analyse the difference between key exchanges in wpa2 and wpa3.
+![image](https://github.com/anandurdas11/Networking--Fundamental/assets/83402050/66279a7f-94fc-430a-aad9-ab4210dba176)
 
-e. Capture other devices' traffic in open Wi-Fi and try to find its risks.
-
-f. Mark your observations on the difference between wpa2 personal and wpa2 enterprise on the protocol level using the traffic captured.
-
-g. Add your further observations on the traffic that can lead to a leak of sensitive information from this captured traffic.
+some other users are there too . 
 
 b. Wi-Fi with WPA2 – Personal (As an insider)
 a. Analyse the Wi-Fi header parameters for each of the traffic files captured.
 
-b. Wi-Fi with WPA2 – Personal (As an insider)
+## Wi-Fi with WPA2 – Personal (As an insider)
 a. Analyse the Wi-Fi header parameters for each of the traffic files captured
 
  A probe request 
